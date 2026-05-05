@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #eef;
+}
+
+/* Header */
+header {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Nav */
+nav {
+    background: darkgreen;
+    text-align: center;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+.about, .team {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Leadership Cards */
+/* Styling for the entire Leadership Section */
+.team {
+    padding: 30px;
+    background-color: #f0f2f5; /* Light background to match screenshot */
+    font-family: Arial, sans-serif;
+}
+
+/* Outer Card Container */
+.card {
+    background: white;
+    max-width: 600px; /* Reduced box width for a smaller outer box */
+    margin: 20px auto; /* Centers the card on the page */
+    padding: 20px 40px 30px; /* Adjust padding for clean spacing */
+    border-radius: 15px; /* Rounded corners for outer box */
+    border: 1px solid #ddd; /* Subtle border for the outer box */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Soft, professional shadow */
+    text-align: center; /* Ensures all content inside is centered */
+}
+
+/* Medium-Sized Circular Image with Green Border */
+.card img {
+    width: 130px; /* Specific medium size for images with the same class */
+    height: 130px; /* Maintain perfect circle */
+    border-radius: 50%; /* Circle shape */
+    object-fit: cover; /* Prevents image stretching */
+    margin-bottom: 20px; /* Space between image and text */
+}
+
+/* Text Alignment and Styling */
+.card h3 {
+    margin: 10px 0 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6; /* Improves readability of longer text */
+}
+
+/* Styling for Vision/Mission headings inside the card */
+.card strong {
+    font-size: 1.05rem;
+    color: #333;
+}
+
+/* Images inside Cards */
+.card img {
+    width: 100px; /* Reduced image size */
+    height: 100px;
+    border-radius: 100%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .about, .team, .awards {
+        width: 95%;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/* Hover effect for Leadership Cards */
+/* Leadership Card Hover (STRONG + VISIBLE) */
+/* Awards Styling */
+.awards {
+    padding: 50px 20px;
+    background: #f5f7fa;
+    text-align: center;
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+.awards h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.awards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.award-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.award-card h3 {
+    font-size: 18px;
+    color: #27ae60;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+    margin-top: 40px;
+}

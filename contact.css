@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:whitesmoke;
+    color:black;
+}
+header {
+    background:darkgreen;
+    color:wheat;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2rem;
+}
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #ccffcc;
+}
+.contact {
+    background: white;
+    max-width: 500px; /* Professional compact width */
+    margin: 80px auto; /* Balanced spacing from top and bottom */
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px wheat;
+    box-shadow: 0 10px 25px black; /* Deeper shadow for depth */
+    text-align: center;
+}
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.contact h1 {
+    color:green;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+.contact-info p {
+    font-size: 1.1rem;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
